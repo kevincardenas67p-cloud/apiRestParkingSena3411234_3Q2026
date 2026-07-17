@@ -1,7 +1,5 @@
 package com.sena.parqueadero.model;
-
 import java.time.LocalDateTime;
-
 import jakarta.persistence.Column;
 import jakarta.persistence.Entity;
 import jakarta.persistence.GeneratedValue;
@@ -22,11 +20,11 @@ import lombok.ToString;
 @AllArgsConstructor
 @ToString
 @Entity
-@Table(name = "registro")
+@Table(name = "registros")
 public class Registro {
 	@Id
 	@GeneratedValue(strategy = GenerationType.IDENTITY)
-	private Long idregistro;
+	private Long idRegistro;
 	@Column(nullable = false)
 	private LocalDateTime fechaHoraIngreso;
 	private LocalDateTime fechaHoraSalida;

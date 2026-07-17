@@ -25,7 +25,7 @@ public class Vehiculo {
 
 	@Id
 	@GeneratedValue(strategy = GenerationType.IDENTITY)
-	private String idvehiculo;
+	private Long idVehiculo;
 	@Column(unique = true, nullable = false)
 	private String placa;
 	@Enumerated(EnumType.STRING)

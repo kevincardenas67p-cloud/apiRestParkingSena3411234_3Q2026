@@ -20,7 +20,7 @@ import lombok.ToString;
 @AllArgsConstructor
 @ToString
 @Entity
-@Table(name = "tarifa")
+@Table(name = "tarifas")
 public class Tarifa {
 	@Id
 	@GeneratedValue(strategy = GenerationType.IDENTITY)
